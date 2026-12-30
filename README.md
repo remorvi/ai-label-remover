@@ -4,9 +4,9 @@
 
 # remorvi
 
-**With remorvi, AI content keeps its reach**
+**We remove AI labels from your content**
 
-Platforms cut the reach of AI content. remorvi gets your posts their views back
+The No. 1 service for AI content. remorvi brings back your views, your reach and the right geo, and your photos and videos look shot on an iPhone 18 Pro Max
 
 <a href="https://t.me/remorvibot?start=site_github_en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/remorvi-loop-dark.webp"><img src="assets/remorvi-loop.webp" width="720" alt="An AI photo loses its AI label in the remorvi ring and lands in the feed with 41.1K likes" /></picture></a>
 
@@ -97,12 +97,13 @@ Platforms cut the reach of AI content. remorvi gets your posts their views back
 
 ## No. 1 for AI creators
 
-Platforms cut the reach of AI content and slap an AI label on it. remorvi makes your photos and videos look shot on a phone, so they pull views
+One pill for the label, the shadowban and the views that dropped. With remorvi your photos and videos look shot on a phone and pull views
 
 <table>
 <tr><td><b>Reach stays</b></td><td>your AI post gets shown as widely as a phone shot</td></tr>
 <tr><td><b>Views hold up</b></td><td>the feed stops hiding your reels and cutting your impressions</td></tr>
 <tr><td><b>Out of the shadows</b></td><td>new posts land on the For You page again</td></tr>
+<tr><td><b>The right geo</b></td><td>any location and time of the shot, to match the country of your audience</td></tr>
 <tr><td><b>Quality guarantee</b></td><td>no recompression: photos and videos keep their original quality, several at a time</td></tr>
 </table>
 
@@ -168,7 +169,7 @@ Send them as files, not compressed photos – remorvi returns your content in or
 <details>
 <summary><b>How do I try it free?</b></summary>
 <br>
-Tap <a href="https://t.me/remorvibot?start=site_github_en">Try it free</a>, pick a phone and send a photo. Your first files are on us
+Tap <a href="https://t.me/remorvibot?start=site_github_en">Try it free</a>, and remorvi opens in Telegram. Pick a phone and send a photo, your first files are on us
 </details>
 
 More questions and answers are in [Discussions](../../discussions), guides live on [remorvi.com](https://remorvi.com/?utm_source=github&utm_medium=readme&utm_campaign=showcase_en)
