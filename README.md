@@ -43,7 +43,7 @@ The No. 1 service for AI content. remorvi brings back your views, your reach and
 </picture>
 </div>
 
-1. **Pick a phone.** One photo from your phone or a ready-made profile, and all your content looks shot on it
+1. **Pick a phone.** One photo from your phone or the ready-made iPhone 18 Pro Max profile, and all your content looks shot on it
 2. **Upload a photo or video.** remorvi processes it in its original quality
 3. **Grab it and post.** A finished file with no quality loss and the reach of a phone shot
 
@@ -114,7 +114,7 @@ One pill for the label, the shadowban and the views that dropped. With remorvi y
 <br>
 
 <table>
-<tr><td><b>Real camera data</b></td><td>phone model and 200+ parameters from your own device or one of 30+ profiles – iPhone, Samsung, Ray-Ban Meta</td></tr>
+<tr><td><b>Real camera data</b></td><td>phone model and 200+ parameters from your own device or one of 30+ profiles – iPhone 18 Pro Max, Samsung, Ray-Ban Meta</td></tr>
 <tr><td><b>No AI traces</b></td><td>AI markers and suspicious metadata are gone</td></tr>
 <tr><td><b>Photo and video</b></td><td>in original quality, no recompression</td></tr>
 <tr><td><b>Any place and time</b></td><td>content reads like it was shot wherever you want</td></tr>
